@@ -12,6 +12,17 @@ return {
   -- add gruvbox
   { "ellisonleao/gruvbox.nvim" },
 
+  -- Configure bufferline.nvim for rounded borders
+  {
+    "akinsho/bufferline.nvim",
+    event = "VeryLazy",
+    opts = {
+      options = {
+        separator_style = "rounded",
+      },
+    },
+  },
+
   -- Configure LazyVim to load gruvbox
   {
     "LazyVim/LazyVim",
@@ -171,7 +182,11 @@ return {
     event = "VeryLazy",
     opts = function()
       return {
-        --[[add your custom lualine config here]]
+        options = {
+          theme = 'gruvbox',
+          section_separators = { left = '', right = '' },
+          component_separators = { left = '', right = '' }
+        }
       }
     end,
   },
