@@ -2,4 +2,4 @@
 vim.opt.spell = true
 
 -- Choisir la langue française (fr)
-vim.opt.spelllang = { "fr" }
+vim.opt.spelllang = { "en", "fr" }
